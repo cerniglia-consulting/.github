@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=block");
+:root{--paper:#FAF9F6;--surface:#F1EFEA;--ink:#111315;--ink2:#373B40;--ink3:#60656C;--line:#DCD9D0;--signal:#C84317;--signal-text:#C84317;--auto:#166534;--auto-bg:#ECF4EE;--approve-bg:#FBF0EC;--btn:#111315;--btn-text:#FAF9F6}
+.dark{--paper:#111315;--surface:#1A1D20;--ink:#FAF9F6;--ink2:#D3D1CB;--ink3:#9A9EA4;--line:#33373C;--signal:#C84317;--signal-text:#EE7B52;--auto:#7FC79A;--auto-bg:#17261D;--approve-bg:#2B1B15;--btn:#FAF9F6;--btn-text:#111315}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;width:max-content}
+.card{position:relative;background:var(--paper);border:1px solid var(--line)}
+.mono{font-family:"IBM Plex Mono",monospace;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.logo{display:block;width:auto}
+.dark .on-light,html:not(.dark) .on-dark{display:none}
+.sq{display:inline-block;background:var(--signal);flex:none}
